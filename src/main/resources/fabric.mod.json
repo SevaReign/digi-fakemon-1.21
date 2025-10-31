@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "digifakemon",
+	"version": "${version}",
+	"name": "Digi-Fakemon",
+	"description": "DigiFakemon is a mod that aims to add in Fakemon that are heavy inspired or slight redesigns of Digimon simply known as Digi-Gens",
+	"authors": [
+		"SevaReign"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/digifakemon/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.sevareign.digifakemon.DigiFakemon"
+		],
+		"fabric-datagen": [
+			"com.sevareign.digifakemon.DigiFakemonDataGenerator"
+		],
+      "client": [
+        "com.sevareign.digifakemon.DigiFakemonClient"
+      ]
+	},
+	"mixins": [
+		"digifakemon.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
