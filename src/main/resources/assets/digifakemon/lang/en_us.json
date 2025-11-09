@@ -1,0 +1,40 @@
+{
+  "item.digifakemon.refined_alloy_core": "Refined Alloy Core",
+  "item.digifakemon.refined_orchid_core": "Refined Orchid Core",
+  "item.digifakemon.refined_cerulean_core": "Refined Cerulean Core",
+  "item.digifakemon.refined_azure_core": "Refined Azure Core",
+
+  "item.digifakemon.refined_alloy_nexium": "Refined Alloy Nexium Ingot",
+  "item.digifakemon.refined_frost_nexium": "Refined Frost Nexium Ingot",
+  "item.digifakemon.refined_fae_nexium": "Refined Fae Nexium Ingot",
+  "item.digifakemon.refined_hex_nexium": "Refined Hex Nexium Ingot",
+
+  "item.digifakemon.nexium": "Nexium Ingot",
+  "item.digifakemon.hex_nexium": "Hex Nexium Ingot",
+  "item.digifakemon.fae_nexium": "Fae Nexium Ingot",
+  "item.digifakemon.frost_nexium": "Frost Nexium Ingot",
+  "item.digifakemon.flux_nexium": "Flux Nexium Ingot",
+
+  "item.digifakemon.empty_nexium_core": "Empty Nexium Core",
+  "item.digifakemon.faecore": "Fae Core",
+  "item.digifakemon.frostcore": "Frost Core",
+  "item.digifakemon.fluxcore": "Flux Core",
+  "item.digifakemon.hexcore": "Hex Core",
+
+  "item.digifakemon.empty_evomodule": "Empty EvoModule",
+  "item.digifakemon.hex_evomodule": "Hex EvoModule",
+  "item.digifakemon.fulgur_evomodule": "Fulgur EvoModule",
+  "item.digifakemon.frost_evomodule": "Frost EvoModule",
+  "item.digifakemon.fae_evomodule": "Fae EvoModule",
+  "item.digifakemon.fulgur_x_core": " Fulgur X Core",
+
+  "item.digifakemon.empty_x_core": "Empty X Core",
+  "item.digifakemon.fae_x_core": "Fae X Core",
+  "item.digifakemon.frost_x_core": "Frost X Core",
+  "item.digifakemon.eclipse_x_core": "Eclipse X Core",
+
+  "block.digifakemon.fabricator": "Fabricator",
+  "block.digifakemon.extractor": "Extractor"
+
+
+}

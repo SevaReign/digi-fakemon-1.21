@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "digifakemon:block/extractor",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "digifakemon:block/extractor"
+    },
+    "facing=south": {
+      "model": "digifakemon:block/extractor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "digifakemon:block/extractor",
+      "y": 270
+    }
+  }
+}

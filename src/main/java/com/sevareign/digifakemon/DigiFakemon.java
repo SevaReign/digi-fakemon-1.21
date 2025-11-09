@@ -1,5 +1,8 @@
 package com.sevareign.digifakemon;
 
+import com.sevareign.digifakemon.block.ModBlocks;
+import com.sevareign.digifakemon.block.entity.ModBlockEntities;
+import com.sevareign.digifakemon.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -15,5 +18,8 @@ public class DigiFakemon implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+        ModItems.registerModItems();
+        ModBlocks.registerModBlocks();
+        ModBlockEntities.registerBlockEntities();
 	}
 }

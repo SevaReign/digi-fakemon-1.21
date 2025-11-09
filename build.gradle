@@ -1,7 +1,11 @@
 plugins {
 	id 'fabric-loom' version "${loom_version}"
-	id 'maven-publish'
+    id("java")
+    id("dev.architectury.loom") version("1.7-SNAPSHOT")
+    id("architectury-plugin") version("3.4-SNAPSHOT")
+    id("jvm") version "1.9.23"
 }
+
 
 version = project.mod_version
 group = project.maven_group
@@ -10,13 +14,11 @@ base {
 	archivesName = project.archives_base_name
 }
 
-repositories {
-	// Add repositories to retrieve artifacts from in here.
-	// You should only use this when depending on other mods because
-	// Loom adds the essential maven repositories to download Minecraft and libraries from automatically.
-	// See https://docs.gradle.org/current/userguide/declaring_repositories.html
-	// for more information about repositories.
-}
+repositories
+    mavenCentral()
+    maven(url = "https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/")
+    maven("https://maven.impactdev.net/repository/development/")
+    maven("https://oss.sonatype.org/content/repositories/snapshots")
 
 fabricApi {
 	configureDataGeneration {
@@ -26,13 +28,18 @@ fabricApi {
 
 dependencies {
 	// To change the versions see the gradle.properties file
-	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    minecraft("net.minecraft:minecraft:1.21.1")
 	mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
-	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation("net.fabricmc:fabric-loader:0.16.5")
 
-	// Fabric API. This is technically optional, but you probably want it anyway.
-	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
-	
+    modRuntimeOnly("net.fabricmc.fabric-api:fabric-api:0.104.0+1.21.1")
+    modImplementation(fabricApi.module("fabric-command-api-v2", "0.104.0+1.21.1"))
+
+    modImplementation("net.fabricmc:fabric-language-kotlin:1.12.3+kotlin.2.0.21")
+    modImplementation("com.cobblemon:fabric:1.6.0+1.21.1-SNAPSHOT")
+
+    testImplementation("org.junit.jupiter:junit-jupiter-api:5.10.0")
+    testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine:5.10.0")
 }
 
 processResources {
